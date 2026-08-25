@@ -1,0 +1,183 @@
+/*Resposive et breakpoint imposé*/
+main {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 30px;
+}
+
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+
+/*Typographie de la page et couleur et taille des textes*/
+body{
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial,
+    sans-serif;
+    font-weight: normal;
+    font-size: 14px;
+    color: #111827;
+}
+
+p{
+    color: #6b7280;
+}
+
+h1{
+    font-size: 20px;
+}
+
+.La-recette h2{
+    font-size: 32px;
+}
+
+.La-recette h3{
+    font-size: 24px;
+}
+
+h1, h2, h3{
+    font-weight: bold;
+}
+
+label{
+    font-weight: bold;
+}
+
+/*Mise en forme de la page*/
+.container{
+    box-sizing: border-box;
+    background-color: #f6f7fb;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+/*mise en forme du header*/
+header{
+    display: flex;
+    align-items: center;
+    gap:20px;
+    padding: 3px;
+}
+
+.logo-site{
+    font-size: 25px;
+    border-radius: 16px;
+    padding: 6px;
+    border: 1px solid #e5e7eb;
+    background-color: #fafafa;
+    margin-top: 6px;
+}
+
+.text-header{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.text-header h1,
+.text-header p{
+    margin: 0;
+}
+/* séparation du header et du main*/
+hr{
+    border-top: 1px solid #e5e7eb;
+    margin: 15px -16px;
+}
+
+
+/*Balise article pour les ingrédients et la préparation*/
+ .recette{
+    border-radius: 12px;
+    padding: 14px;
+    border: 1px solid #e5e7eb;
+    background-color: #fafafa;
+ }
+
+/*Contour des carte recette, champs de formulaire et commentaires*/
+section{
+    box-sizing: border-box;
+    border-radius: 16px;
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+    background-color: #ffffff;
+}
+
+/*Section présice de la carte formulaire et commentaire*/
+.Formulaire-commentaire{
+    background-color: #ffffff;
+}
+
+/*Mise en forme du formulaire*/
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/*Mise en forme des champs du formulaire*/
+input{
+    border-radius: 12px;
+    Padding : 10px 12px;
+    margin-top: 5px;
+    border: 1px solid #e5e7eb;
+}
+
+textarea{
+    border-radius: 12px;
+    padding : 10px 12px;
+    margin-top: 5px;
+    border: 1px solid #e5e7eb;
+}
+
+button[type="submit"]{
+    color: white;
+    background-color: #2563eb;
+    border-radius: 12px;
+    padding: 10px 14px;
+    width: 100%;
+}
+
+/*Mise en forme du message d'erreur ( seleument visible si une des règles n'est pas respectée )*/
+.message-erreur{
+    color: #dc2626;
+    background-color: #fee2e2;
+    border-radius: 12px;
+    padding: 10px 14px;
+    display: none; /*Le JavaScript le fera apparaitre*/
+}
+
+/*Cartes commentaires*/
+.commentaires{
+    padding : 14px;
+    border-radius : 12px;
+    border : 1px solid #e5e7eb;
+    background-color: #ffffff;
+}
+
+.commentaires p{
+    color: #111827;
+}
+
+.liste-commentaires{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/*Boutton supprimer*/
+button[type="button"]{
+    color: #dc2626;
+    background: none;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/*Footer*/
+footer{
+    text-align: center;
+    padding-top: 5px;
+}
